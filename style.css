@@ -1,0 +1,562 @@
+/*  1. VARIABLES (colors and fonts)*/
+:root {
+  --navy: #101820;
+  --gold: #C5A253;
+  --beige: #F5F0E6;
+  --charcoal: #252525;
+  --white: #FFFFFF;
+  --dark-brown: #3B2A1A;
+  --muted-gold: #A88B45;
+
+  --font-heading: Georgia, "Times New Roman", serif;
+  --font-body: "Segoe UI", Arial, sans-serif;
+}
+
+/* 2. RESET & BASE STYLES*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--beige);
+  color: var(--charcoal);
+  line-height: 1.6;
+}
+
+h1, h2, h3 {
+  font-family: var(--font-heading);
+  line-height: 1.2;
+}
+
+a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* 3. BUTTONS */
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 4px;
+  font-weight: 600;
+  border: 2px solid var(--gold);
+  transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+.btn-primary {
+  background-color: var(--gold);
+  color: var(--navy);
+}
+
+.btn-primary:hover {
+  background-color: var(--muted-gold);
+  border-color: var(--muted-gold);
+}
+
+.btn-secondary {
+  background-color: transparent;
+  color: var(--gold);
+}
+
+.btn-secondary:hover {
+  background-color: var(--gold);
+  color: var(--navy);
+}
+
+/* 4. HEADER & NAVBAR*/
+.site-header {
+  background-color: var(--navy);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  border-bottom: 2px solid var(--gold);
+}
+
+.navbar {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--gold);
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.logo-icon {
+  font-size: 1.8rem;
+}
+
+.nav-menu {
+  display: flex;
+  gap: 28px;
+}
+
+.nav-link {
+  color: var(--beige);
+  font-weight: 500;
+  padding: 6px 0;
+  border-bottom: 2px solid transparent;
+  transition: color 0.3s, border-color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--gold);
+  border-bottom-color: var(--gold);
+}
+
+
+/*5. HERO SECTION */
+.hero {
+  background: linear-gradient(135deg, var(--navy) 0%, #1c2b38 100%);
+  color: var(--beige);
+  text-align: center;
+  padding: 120px 20px;
+}
+
+.hero-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  color: var(--gold);
+  margin-bottom: 16px;
+}
+
+.hero-tagline {
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.hero-text {
+  font-size: 1.1rem;
+  margin-bottom: 36px;
+  opacity: 0.9;
+}
+
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+/*6. INTRODUCTION SECTION*/
+
+.intro {
+  padding: 80px 0;
+  text-align: center;
+}
+
+.intro .container {
+  max-width: 800px;
+}
+
+.intro h2 {
+  font-size: 2.2rem;
+  color: var(--navy);
+  margin-bottom: 20px;
+}
+
+.intro p {
+  font-size: 1.1rem;
+}
+
+/* 7. HAMBURGER BUTTON */
+.nav-toggle {
+  display: none;           
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.nav-toggle .bar {
+  display: block;
+  width: 26px;
+  height: 3px;
+  background-color: var(--gold);
+  border-radius: 2px;
+  transition: transform 0.3s, opacity 0.3s;
+}
+
+
+.nav-toggle[aria-expanded="true"] .bar:nth-child(1) {
+  transform: translateY(8px) rotate(45deg);
+}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(2) {
+  opacity: 0;
+}
+.nav-toggle[aria-expanded="true"] .bar:nth-child(3) {
+  transform: translateY(-8px) rotate(-45deg);
+}
+
+
+/* 8. SHARED SECTION STYLES*/
+.section-title {
+  font-size: 2.2rem;
+  color: var(--navy);
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.placeholder {
+  background-color: var(--muted-gold);
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+}
+
+.btn-dark {
+  background-color: var(--navy);
+  color: var(--gold);
+}
+
+.btn-dark:hover {
+  background-color: var(--gold);
+  color: var(--navy);
+}
+
+/* 9. FEATURED ARTIFACTS (CARDS) */
+.featured {
+  padding: 80px 0;
+  background-color: var(--white);
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 28px;
+}
+
+.card {
+  background-color: var(--beige);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+.card-image {
+  height: 200px;
+}
+
+.card-body {
+  padding: 20px;
+}
+
+.card-body h3 {
+  color: var(--navy);
+  margin-bottom: 8px;
+}
+
+.card-body p {
+  margin-bottom: 14px;
+}
+
+.card-link {
+  color: var(--dark-brown);
+  font-weight: 600;
+}
+
+.card-link:hover {
+  color: var(--muted-gold);
+}
+
+/* 10. SPLIT SECTIONS (PHARAOHS & TIMELINE)*/
+.split {
+  padding: 80px 0;
+}
+
+.split-inner {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.split-reverse .split-inner {
+  flex-direction: row-reverse;
+}
+
+.split-text,
+.split-image {
+  flex: 1;
+}
+
+.split-text h2 {
+  font-size: 2rem;
+  color: var(--navy);
+  margin-bottom: 16px;
+}
+
+.split-text p {
+  margin-bottom: 24px;
+}
+
+.split-image {
+  height: 280px;
+  border-radius: 8px;
+}
+
+/* 11. CALL TO ACTION*/
+.cta {
+  background-color: var(--navy);
+  color: var(--beige);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.cta h2 {
+  color: var(--gold);
+  font-size: 2.2rem;
+  margin-bottom: 12px;
+}
+
+.cta p {
+  margin-bottom: 28px;
+}
+
+/* ==========================================
+   14. ABOUT PAGE
+   ========================================== */
+.page-banner {
+  background: linear-gradient(135deg, var(--navy) 0%, #1c2b38 100%);
+  color: var(--beige);
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.page-banner h1 {
+  font-size: 3rem;
+  color: var(--gold);
+  margin-bottom: 10px;
+}
+
+.page-banner p {
+  font-family: var(--font-heading);
+  font-style: italic;
+  font-size: 1.2rem;
+}
+
+.mission {
+  background-color: var(--dark-brown);
+  color: var(--beige);
+  text-align: center;
+  padding: 80px 0;
+}
+
+.mission .container {
+  max-width: 800px;
+}
+
+.mission h2 {
+  color: var(--gold);
+  font-size: 2.2rem;
+  margin-bottom: 16px;
+}
+
+.mission p {
+  font-size: 1.15rem;
+}
+
+.values {
+  padding: 80px 0;
+  background-color: var(--white);
+}
+
+.values .card {
+  text-align: center;
+  border-top: 4px solid var(--gold);
+}
+
+/*12. RESPONSIVE (MOBILE & TABLET) */
+@media (max-width: 768px) {
+
+  .navbar {
+    position: relative;
+  }
+
+  .nav-toggle {
+    display: flex;        
+  }
+
+  .nav-menu {
+    display: none;         
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    flex-direction: column;
+    gap: 0;
+    background-color: var(--navy);
+    border-top: 1px solid var(--muted-gold);
+    padding: 10px 20px 20px;
+  }
+
+  .nav-menu.open {
+    display: flex;      
+  }
+
+  .nav-link {
+    display: block;
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(197, 162, 83, 0.2);
+  }
+
+  .hero {
+    padding: 80px 20px;
+  }
+
+  .hero h1 {
+    font-size: 2.4rem;
+  }
+
+  .hero-tagline {
+    font-size: 1.15rem;
+  }
+
+  .intro {
+    padding: 60px 0;
+  }
+
+  .intro h2 {
+    font-size: 1.8rem;
+  }
+
+    .card-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .split-inner,
+  .split-reverse .split-inner {
+    flex-direction: column;
+  }
+
+  .split-image {
+    width: 100%;
+  }
+
+  .section-title,
+  .split-text h2,
+  .cta h2 {
+    font-size: 1.8rem;
+  }
+    .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+    .page-banner {
+    padding: 60px 20px;
+  }
+
+  .page-banner h1 {
+    font-size: 2.2rem;
+  }
+
+  .mission h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* 12. FOOTER*/
+.site-footer {
+  background-color: var(--navy);
+  color: var(--beige);
+  border-top: 2px solid var(--gold);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1.5fr;
+  gap: 40px;
+  padding-top: 60px;
+  padding-bottom: 40px;
+}
+
+.footer-about p {
+  margin-top: 14px;
+  opacity: 0.85;
+}
+
+.footer-col h3 {
+  color: var(--gold);
+  font-size: 1.1rem;
+  margin-bottom: 16px;
+}
+
+.footer-col li {
+  margin-bottom: 10px;
+}
+
+.footer-col a {
+  color: var(--beige);
+  transition: color 0.3s;
+}
+
+.footer-col a:hover {
+  color: var(--gold);
+}
+
+.footer-about .logo {
+  color: var(--gold);
+}
+
+.footer-bottom {
+  border-top: 1px solid rgba(197, 162, 83, 0.3);
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9rem;
+}
