@@ -1,0 +1,301 @@
+
+/* =========================================
+   TIMELINE PAGE
+========================================= */
+
+.timeline-hero {
+    background: linear-gradient(135deg, #101820, #1c303e);
+    color: var(--white);
+    text-align: center;
+    padding: 85px 20px;
+    border-bottom: 3px solid var(--gold);
+}
+
+.timeline-subtitle {
+    color: var(--gold);
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.timeline-hero h1 {
+    color: var(--gold);
+    font-size: 2.8rem;
+    margin: 15px 0;
+}
+
+.timeline-hero p {
+    max-width: 750px;
+    margin: auto;
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.timeline-section {
+    background-color: var(--beige);
+    padding: 60px 0;
+}
+
+.timeline-intro {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.timeline-intro h2,
+.historical-periods > h2,
+.timeline-events-section > h2 {
+    color: var(--dark-brown);
+    font-size: 2rem;
+    margin-bottom: 12px;
+}
+
+.timeline-intro p {
+    max-width: 750px;
+    margin: auto;
+    color: #666;
+    line-height: 1.7;
+}
+
+
+/* SEARCH AND FILTERS */
+
+.timeline-controls {
+    display: flex;
+    gap: 15px;
+    margin: 35px 0 55px;
+}
+
+.timeline-controls input,
+.timeline-controls select {
+    padding: 13px 15px;
+    border: 1px solid #d7c7a5;
+    border-radius: 6px;
+    background-color: var(--white);
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+}
+
+.timeline-controls input {
+    flex: 1;
+    min-width: 0;
+}
+
+.timeline-controls select {
+    min-width: 210px;
+}
+
+.timeline-controls input:focus,
+.timeline-controls select:focus {
+    outline: 2px solid var(--gold);
+    border-color: var(--gold);
+}
+
+
+/* HISTORICAL PERIODS */
+
+.historical-periods {
+    margin-bottom: 65px;
+}
+
+.historical-periods > h2,
+.timeline-events-section > h2 {
+    text-align: center;
+}
+
+.periods-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.period-card {
+    background-color: var(--white);
+    border-top: 4px solid var(--gold);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.period-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 7px 18px rgba(0, 0, 0, 0.12);
+}
+
+.period-card span {
+    display: inline-block;
+    color: var(--muted-gold);
+    font-size: 0.85rem;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.period-card h3 {
+    color: var(--dark-brown);
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.period-card p {
+    color: #666;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+
+/* EVENTS TIMELINE */
+
+.timeline-events-section {
+    padding-top: 20px;
+}
+
+.timeline-events-description {
+    text-align: center;
+    color: #666;
+    margin: 12px 0 40px;
+}
+
+.timeline-events {
+    position: relative;
+    max-width: 900px;
+    margin: auto;
+    padding: 10px 0;
+}
+
+.timeline-events::before {
+    content: "";
+    position: absolute;
+    left: 25px;
+    top: 0;
+    bottom: 0;
+    width: 3px;
+    background-color: var(--gold);
+}
+
+.timeline-event {
+    position: relative;
+    padding-left: 75px;
+    margin-bottom: 35px;
+}
+
+.timeline-event::before {
+    content: "";
+    position: absolute;
+    left: 16px;
+    top: 25px;
+    width: 18px;
+    height: 18px;
+    background-color: var(--gold);
+    border: 4px solid var(--beige);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-event-card {
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    border-left: 4px solid var(--gold);
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+    transition: transform 0.3s;
+}
+
+.timeline-event-card:hover {
+    transform: translateX(5px);
+}
+
+.timeline-event-date {
+    color: var(--muted-gold);
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+.timeline-event-card h3 {
+    color: var(--dark-brown);
+    font-size: 1.35rem;
+    margin: 10px 0;
+}
+
+.timeline-event-card p {
+    color: #555;
+    line-height: 1.8;
+    margin-bottom: 12px;
+}
+
+.timeline-event-period {
+    display: inline-block;
+    background-color: #f0e5c9;
+    color: var(--dark-brown);
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+}
+
+.timeline-no-results {
+    text-align: center;
+    padding: 40px 15px;
+    color: var(--dark-brown);
+    font-weight: bold;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+
+    .timeline-hero {
+        padding: 60px 20px;
+    }
+
+    .timeline-hero h1 {
+        font-size: 2rem;
+    }
+
+    .timeline-section {
+        padding: 40px 15px;
+    }
+
+    .periods-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .timeline-controls {
+        flex-direction: column;
+    }
+
+    .timeline-controls select {
+        width: 100%;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .periods-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .timeline-hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .timeline-event {
+        padding-left: 55px;
+    }
+
+    .timeline-events::before {
+        left: 15px;
+    }
+
+    .timeline-event::before {
+        left: 6px;
+    }
+
+    .timeline-event-card {
+        padding: 18px;
+    }
+
+}
