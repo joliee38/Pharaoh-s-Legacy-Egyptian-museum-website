@@ -1,0 +1,210 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Explore the historical timeline of ancient Egypt, from its unification to the Ptolemaic period.">
+
+    <title>Historical Timeline | Pharaoh's Legacy</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/timeline.css">
+
+    <script src="../js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon" aria-hidden="true">☥</span>
+                <span class="logo-text">Pharaoh's Legacy</span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle"
+                type="button"
+                aria-label="Toggle navigation menu"
+                aria-expanded="false"
+                aria-controls="nav-menu">
+
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="artifacts.html" class="nav-link">Artifacts</a></li>
+                <li><a href="pharaohs.html" class="nav-link">Pharaohs</a></li>
+                <li><a href="timeline.html" class="nav-link active" aria-current="page">Timeline</a></li>
+                <li><a href="exhibitions.html" class="nav-link">Exhibitions</a></li>
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <!-- HERO SECTION -->
+    <section class="timeline-hero">
+
+        <div class="container">
+
+            <span class="timeline-subtitle">Journey Through Time</span>
+
+            <h1>Ancient Egyptian Timeline</h1>
+
+            <p>
+                Discover the remarkable history of ancient Egypt,
+                from the unification of the kingdom to the end of the
+                Ptolemaic era.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TIMELINE MAIN CONTENT -->
+    <main class="timeline-section">
+
+        <div class="container">
+
+            <div class="timeline-intro">
+
+                <h2>Explore Egyptian History</h2>
+
+                <p>
+                    Travel through thousands of years and discover
+                    the most important events, rulers, and achievements
+                    of ancient Egyptian civilization.
+                </p>
+
+            </div>
+
+
+            <!-- SEARCH AND FILTERS -->
+            <div class="timeline-controls">
+
+                <input
+                    type="search"
+                    id="timeline-search"
+                    placeholder="Search historical events..."
+                    aria-label="Search historical events"
+                >
+
+                <select id="timeline-period-filter"
+                    aria-label="Filter by historical period">
+
+                    <option value="all">All Periods</option>
+                    <option value="early-dynastic">Early Dynastic Period</option>
+                    <option value="old-kingdom">Old Kingdom</option>
+                    <option value="middle-kingdom">Middle Kingdom</option>
+                    <option value="new-kingdom">New Kingdom</option>
+                    <option value="late-period">Late Period</option>
+                    <option value="ptolemaic">Ptolemaic Period</option>
+
+                </select>
+
+            </div>
+
+
+            <!-- HISTORICAL PERIODS -->
+            <section class="historical-periods">
+
+                <h2>Historical Periods</h2>
+
+                <div class="periods-grid">
+
+                    <article class="period-card">
+                        <span>3100–2686 BC</span>
+                        <h3>Early Dynastic Period</h3>
+                        <p>Unification of Upper and Lower Egypt and the beginning of dynastic rule.</p>
+                    </article>
+
+                    <article class="period-card">
+                        <span>2686–2181 BC</span>
+                        <h3>Old Kingdom</h3>
+                        <p>The age of pyramid building and powerful pharaohs.</p>
+                    </article>
+
+                    <article class="period-card">
+                        <span>2055–1650 BC</span>
+                        <h3>Middle Kingdom</h3>
+                        <p>A period of reunification, prosperity, and cultural development.</p>
+                    </article>
+
+                    <article class="period-card">
+                        <span>1550–1069 BC</span>
+                        <h3>New Kingdom</h3>
+                        <p>Egypt reached great military and political power.</p>
+                    </article>
+
+                    <article class="period-card">
+                        <span>664–332 BC</span>
+                        <h3>Late Period</h3>
+                        <p>A time of changing rulers and renewed Egyptian traditions.</p>
+                    </article>
+
+                    <article class="period-card">
+                        <span>305–30 BC</span>
+                        <h3>Ptolemaic Period</h3>
+                        <p>The Greek dynasty ruled Egypt, ending with Cleopatra VII.</p>
+                    </article>
+
+                </div>
+
+            </section>
+
+
+            <!-- EVENTS TIMELINE -->
+            <section class="timeline-events-section">
+
+                <h2>Major Historical Events</h2>
+
+                <p class="timeline-events-description">
+                    Discover the events that shaped ancient Egyptian civilization.
+                </p>
+
+                <div id="timeline-events" class="timeline-events">
+
+                    <!-- Events generated by JavaScript -->
+
+                </div>
+
+                <p id="timeline-no-results" class="timeline-no-results" hidden>
+                    No historical events found. Try another search or period.
+                </p>
+
+            </section>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                &copy; <span id="current-year"></span>
+                Pharaoh's Legacy. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
