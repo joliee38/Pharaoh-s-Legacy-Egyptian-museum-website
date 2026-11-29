@@ -1,470 +1,732 @@
 
-// ========================================
-// PHARAOH'S LEGACY - PHARAOHS DATA
-// Temporary data until Member 3 connects APIs
-// ========================================
+// =========================================
+// PHARAOHS GALLERY
+// Sample data - Member 3 can connect APIs later.
+// =========================================
 
 const pharaohs = [
 
+    // 1. NARMER
     {
-        id: "tutankhamun",
-        name: "Tutankhamun",
-        title: "The Boy King",
-        period: "new-kingdom",
-        periodName: "New Kingdom",
-        dynasty: "18",
-        dynastyName: "18th Dynasty",
-        reign: "1332–1323 BC",
-        image: "../images/pharaohs/tutankhamun.jpg",
-        description: "Tutankhamun became pharaoh at a very young age and is one of the most famous rulers of ancient Egypt.",
+        id: "narmer",
+        name: "Narmer",
+        period: "early-dynastic",
+        periodName: "Early Dynastic Period",
+        dynasty: "1",
+        dynastyName: "1st Dynasty",
+        reign: "Around 3100 BC",
+        title: "King of Upper and Lower Egypt",
+        image: "../images/pharaohs/narmer.jpg",
+
+        shortDescription:
+            "Traditionally associated with the unification of Upper and Lower Egypt.",
+
+        biography:
+            "Narmer is one of the earliest known ancient Egyptian rulers. He is traditionally identified with the king who unified Upper and Lower Egypt, an event associated with the beginning of the Early Dynastic Period.",
+
         achievements: [
-            "Restored traditional Egyptian religious practices.",
-            "Moved the royal court back to Thebes.",
-            "Became famous after the discovery of his nearly intact tomb."
-        ],
-        location: "Valley of the Kings, Luxor",
-        legacy: "His tomb, discovered by Howard Carter in 1922, revealed extraordinary treasures and provided valuable insight into ancient Egyptian royal life."
+            "Traditionally associated with the unification of Upper and Lower Egypt.",
+            "Connected with the famous Narmer Palette.",
+            "Associated with the beginnings of dynastic kingship in Egypt."
+        ]
     },
 
+
+    // 2. DJOSER
     {
-        id: "ramesses-ii",
-        name: "Ramesses II",
-        title: "Ramesses the Great",
-        period: "new-kingdom",
-        periodName: "New Kingdom",
-        dynasty: "19",
-        dynastyName: "19th Dynasty",
-        reign: "1279–1213 BC",
-        image: "../images/pharaohs/ramesses-ii.jpg",
-        description: "Ramesses II was one of ancient Egypt's most powerful and celebrated pharaohs.",
+        id: "djoser",
+        name: "Djoser",
+        period: "old-kingdom",
+        periodName: "Old Kingdom",
+        dynasty: "3",
+        dynastyName: "3rd Dynasty",
+        reign: "Around 2670–2650 BC",
+        title: "King of the 3rd Dynasty",
+        image: "../images/pharaohs/djoser.jpg",
+
+        shortDescription:
+            "Remembered for the Step Pyramid at Saqqara.",
+
+        biography:
+            "Djoser was a ruler of the Third Dynasty. His funerary complex at Saqqara, especially the Step Pyramid, represents a major development in ancient Egyptian architecture.",
+
         achievements: [
-            "Led the Egyptian army at the Battle of Kadesh.",
-            "Built the magnificent temples of Abu Simbel.",
-            "Expanded and strengthened Egypt's influence."
-        ],
-        location: "Abu Simbel and Thebes",
-        legacy: "He is remembered for his monumental architecture, long reign, and major influence on Egyptian history."
+            "Commissioned the Step Pyramid at Saqqara.",
+            "Developed a large stone funerary complex.",
+            "His reign represents an important stage in Old Kingdom architecture."
+        ]
     },
 
-    {
-        id: "hatshepsut",
-        name: "Hatshepsut",
-        title: "The Female Pharaoh",
-        period: "new-kingdom",
-        periodName: "New Kingdom",
-        dynasty: "18",
-        dynastyName: "18th Dynasty",
-        reign: "1479–1458 BC",
-        image: "../images/pharaohs/hatshepsut.jpg",
-        description: "Hatshepsut was one of the most successful female rulers in ancient Egyptian history.",
-        achievements: [
-            "Organized a famous trading expedition to Punt.",
-            "Constructed her magnificent mortuary temple at Deir el-Bahari.",
-            "Promoted trade, architecture, and economic development."
-        ],
-        location: "Deir el-Bahari, Luxor",
-        legacy: "Her reign was marked by prosperity, impressive construction projects, and successful international trade."
-    },
 
-    {
-        id: "nefertiti",
-        name: "Nefertiti",
-        title: "The Beautiful One Has Come",
-        period: "new-kingdom",
-        periodName: "New Kingdom",
-        dynasty: "18",
-        dynastyName: "18th Dynasty",
-        reign: "c. 1353–1336 BC",
-        image: "../images/pharaohs/nefertiti.jpg",
-        description: "Queen Nefertiti was the wife of Akhenaten and an influential royal figure during the Amarna Period.",
-        achievements: [
-            "Played an important role in the religious changes of Akhenaten.",
-            "Appeared prominently in royal art and monuments.",
-            "Became one of the most recognizable figures of ancient Egypt."
-        ],
-        location: "Amarna, Egypt",
-        legacy: "Her famous painted bust is one of the most celebrated works of ancient Egyptian art."
-    },
-
+    // 3. KHUFU
     {
         id: "khufu",
         name: "Khufu",
-        title: "The Builder of the Great Pyramid",
         period: "old-kingdom",
         periodName: "Old Kingdom",
         dynasty: "4",
         dynastyName: "4th Dynasty",
-        reign: "c. 2589–2566 BC",
+        reign: "Around 2589–2566 BC",
+        title: "King of the 4th Dynasty",
         image: "../images/pharaohs/khufu.jpg",
-        description: "Khufu was an important Old Kingdom ruler best known for commissioning the Great Pyramid of Giza.",
+
+        shortDescription:
+            "Best known for commissioning the Great Pyramid of Giza.",
+
+        biography:
+            "Khufu was a Fourth Dynasty ruler of the Old Kingdom. He is best known for the Great Pyramid at Giza, one of the most famous monuments of ancient Egypt.",
+
         achievements: [
             "Commissioned the Great Pyramid of Giza.",
-            "Organized large-scale construction projects.",
-            "Strengthened royal authority during the Fourth Dynasty."
-        ],
-        location: "Giza, Egypt",
-        legacy: "The Great Pyramid remains one of the most extraordinary achievements of ancient Egyptian civilization."
+            "Oversaw one of the largest royal building projects in ancient Egypt.",
+            "His pyramid became the only surviving wonder of the ancient world's original Seven Wonders."
+        ]
     },
 
-    {
-        id: "senusret-iii",
-        name: "Senusret III",
-        title: "The Powerful King",
-        period: "middle-kingdom",
-        periodName: "Middle Kingdom",
-        dynasty: "12",
-        dynastyName: "12th Dynasty",
-        reign: "c. 1878–1839 BC",
-        image: "../images/pharaohs/senusret-iii.jpg",
-        description: "Senusret III was a powerful ruler who strengthened Egypt's administration and expanded its influence into Nubia.",
-        achievements: [
-            "Led military campaigns in Nubia.",
-            "Strengthened Egypt's southern borders.",
-            "Reorganized parts of the Egyptian administration."
-        ],
-        location: "Nubia and Egypt",
-        legacy: "He became known for his strong leadership and distinctive royal statues."
-    },
 
+    // 4. HATSHEPSUT
     {
-        id: "ramesses-iii",
-        name: "Ramesses III",
-        title: "The Defender of Egypt",
+        id: "hatshepsut",
+        name: "Hatshepsut",
         period: "new-kingdom",
         periodName: "New Kingdom",
-        dynasty: "20",
-        dynastyName: "20th Dynasty",
-        reign: "c. 1186–1155 BC",
-        image: "../images/pharaohs/ramesses-iii.jpg",
-        description: "Ramesses III was one of the last great warrior pharaohs of the New Kingdom.",
+        dynasty: "18",
+        dynastyName: "18th Dynasty",
+        reign: "Around 1479–1458 BC",
+        title: "Pharaoh of the 18th Dynasty",
+        image: "../images/pharaohs/hatshepsut.jpg",
+
+        shortDescription:
+            "Known for major building projects and expanding trade.",
+
+        biography:
+            "Hatshepsut was one of ancient Egypt's most successful female pharaohs. Her reign was marked by prosperity, trade, and ambitious construction projects, including her mortuary temple at Deir el-Bahari.",
+
         achievements: [
-            "Defeated invasions by the Sea Peoples.",
-            "Protected Egypt from external threats.",
-            "Built the impressive temple complex at Medinet Habu."
-        ],
-        location: "Medinet Habu, Luxor",
-        legacy: "His military achievements helped preserve Egypt during a period of major regional instability."
+            "Commissioned the mortuary temple at Deir el-Bahari.",
+            "Supported a major trading expedition to the land of Punt.",
+            "Expanded and restored temples and monuments."
+        ]
     },
 
+
+    // 5. AKHENATEN
     {
-        id: "cleopatra",
+        id: "akhenaten",
+        name: "Akhenaten",
+        period: "new-kingdom",
+        periodName: "New Kingdom",
+        dynasty: "18",
+        dynastyName: "18th Dynasty",
+        reign: "Around 1353–1336 BC",
+        title: "King of the 18th Dynasty",
+        image: "../images/pharaohs/akhenaten.jpg",
+
+        shortDescription:
+            "Introduced major religious changes centered on Aten.",
+
+        biography:
+            "Akhenaten is known for major religious and artistic changes during the Eighteenth Dynasty. He promoted the worship of Aten and established a new capital at Akhetaten, now known as Amarna.",
+
+        achievements: [
+            "Promoted the worship of Aten.",
+            "Established the capital city of Akhetaten.",
+            "Inspired a distinctive artistic style known as Amarna art."
+        ]
+    },
+
+
+    // 6. TUTANKHAMUN
+    {
+        id: "tutankhamun",
+        name: "Tutankhamun",
+        period: "new-kingdom",
+        periodName: "New Kingdom",
+        dynasty: "18",
+        dynastyName: "18th Dynasty",
+        reign: "Around 1332–1323 BC",
+        title: "King of the 18th Dynasty",
+        image: "../images/pharaohs/tutankhamun.jpg",
+
+        shortDescription:
+            "Famous for his largely intact tomb discovered in the Valley of the Kings.",
+
+        biography:
+            "Tutankhamun became pharaoh as a child. During his reign, traditional religious practices were restored. His tomb was discovered by Howard Carter in 1922.",
+
+        achievements: [
+            "Restored traditional religious practices and temples.",
+            "His tomb was discovered in the Valley of the Kings in 1922.",
+            "His funerary treasures became among the best-known objects from ancient Egypt."
+        ]
+    },
+
+
+    // 7. RAMESSES II
+    {
+        id: "ramesses-ii",
+        name: "Ramesses II",
+        period: "new-kingdom",
+        periodName: "New Kingdom",
+        dynasty: "19",
+        dynastyName: "19th Dynasty",
+        reign: "Around 1279–1213 BC",
+        title: "King of the 19th Dynasty",
+        image: "../images/pharaohs/ramesses-ii.jpg",
+
+        shortDescription:
+            "Known for monumental building projects and the Battle of Kadesh.",
+
+        biography:
+            "Ramesses II was one of the most prominent rulers of the New Kingdom. His long reign included extensive building projects and the famous conflict with the Hittites at the Battle of Kadesh.",
+
+        achievements: [
+            "Commissioned major monuments, including Abu Simbel.",
+            "Fought the Hittites at the Battle of Kadesh.",
+            "Concluded a well-known peace treaty with the Hittite Empire."
+        ]
+    },
+
+
+    // 8. CLEOPATRA VII
+    {
+        id: "cleopatra-vii",
         name: "Cleopatra VII",
-        title: "The Last Pharaoh",
-        period: "late-period",
+        period: "ptolemaic",
         periodName: "Ptolemaic Period",
         dynasty: "ptolemaic",
         dynastyName: "Ptolemaic Dynasty",
         reign: "51–30 BC",
-        image: "../images/pharaohs/cleopatra.jpg",
-        description: "Cleopatra VII was the last active ruler of the Ptolemaic Kingdom of Egypt.",
+        title: "Queen of the Ptolemaic Kingdom",
+        image: "../images/pharaohs/cleopatra-vii.jpg",
+
+        shortDescription:
+            "The last active ruler of the Ptolemaic Kingdom of Egypt.",
+
+        biography:
+            "Cleopatra VII was the last active ruler of the Ptolemaic Kingdom. She worked to preserve Egypt's independence during a period of growing Roman influence. After her death in 30 BC, Egypt became a Roman province.",
+
         achievements: [
-            "Maintained Egypt's independence for much of her reign.",
-            "Established important political alliances with Rome.",
-            "Was known for her political intelligence and leadership."
-        ],
-        location: "Alexandria, Egypt",
-        legacy: "Her death in 30 BC marked the end of Ptolemaic rule and the beginning of Roman control over Egypt."
+            "Maintained Egypt's rule during a period of Roman expansion.",
+            "Was known for her political and diplomatic activity.",
+            "Her death marked the end of the Ptolemaic dynasty."
+        ]
     }
 
 ];
 
 
-// ========================================
-// GET HTML ELEMENTS
-// ========================================
+// =========================================
+// IMAGE FALLBACK
+// =========================================
 
-const pharaohsGrid = document.getElementById("pharaohs-grid");
-const searchInput = document.getElementById("pharaoh-search");
-const periodFilter = document.getElementById("period-filter");
-const dynastyFilter = document.getElementById("dynasty-filter");
-const sortFilter = document.getElementById("pharaoh-sort");
-const noResults = document.getElementById("no-pharaohs");
+function setPharaohImageFallback(imageElement) {
 
+    imageElement.onerror = function () {
 
-// ========================================
-// DISPLAY PHARAOHS GALLERY
-// ========================================
+        this.onerror = null;
 
-function displayPharaohs(items) {
-
-    if (!pharaohsGrid) return;
-
-    pharaohsGrid.innerHTML = "";
-
-    if (items.length === 0) {
-
-        if (noResults) {
-            noResults.hidden = false;
-        }
-
-        return;
-    }
-
-    if (noResults) {
-        noResults.hidden = true;
-    }
-
-    items.forEach(function(pharaoh) {
-
-        const card = document.createElement("article");
-
-        card.className = "pharaoh-card";
-
-        card.innerHTML = `
-
-            <div class="pharaoh-image">
-                <img
-                    src="${pharaoh.image}"
-                    alt="${pharaoh.name}"
-                    loading="lazy"
-                    onerror="this.onerror=null; this.src='https://placehold.co/600x700/101820/C5A253?text=${encodeURIComponent(pharaoh.name)}';"
-                >
-
-                <span class="pharaoh-period-badge">
-                    ${pharaoh.periodName}
-                </span>
-            </div>
-
-            <div class="pharaoh-info">
-
-                <span class="pharaoh-dynasty">
-                    ${pharaoh.dynastyName}
-                </span>
-
-                <h3>${pharaoh.name}</h3>
-
-                <p class="pharaoh-title">
-                    ${pharaoh.title}
-                </p>
-
-                <p class="pharaoh-description">
-                    ${pharaoh.description}
-                </p>
-
-                <div class="pharaoh-reign">
-                    <span>Reign:</span>
-                    ${pharaoh.reign}
-                </div>
-
-                <a
-                    href="pharaoh-details.html?id=${pharaoh.id}"
-                    class="pharaoh-details-btn"
-                >
-                    Explore Pharaoh
-                </a>
-
-            </div>
-
-        `;
-
-        pharaohsGrid.appendChild(card);
-
-    });
+        this.src ="https://placehold.co/700x500/101820/C5A253?text=Ancient+Egyptian+Ruler";};
 
 }
 
 
-// ========================================
-// SEARCH AND FILTER
-// ========================================
 
-function filterPharaohs() {
+// =========================================
+// PHARAOHS GALLERY
+// =========================================
 
-    if (!pharaohsGrid) return;
+const pharaohsGrid =
+    document.getElementById("pharaohs-grid");
 
-    const searchText = searchInput
-        ? searchInput.value.toLowerCase().trim()
-        : "";
-
-    const selectedPeriod = periodFilter
-        ? periodFilter.value
-        : "all";
-
-    const selectedDynasty = dynastyFilter
-        ? dynastyFilter.value
-        : "all";
-
-    const selectedSort = sortFilter
-        ? sortFilter.value
-        : "default";
-
-
-    let filtered = pharaohs.filter(function(pharaoh) {
-
-        const searchableText = (
-            pharaoh.name + " " +
-            pharaoh.title + " " +
-            pharaoh.description + " " +
-            pharaoh.periodName + " " +
-            pharaoh.dynastyName
-        ).toLowerCase();
-
-        const matchesSearch = searchableText.includes(searchText);
-
-        const matchesPeriod =
-            selectedPeriod === "all" ||
-            pharaoh.period === selectedPeriod;
-
-        const matchesDynasty =
-            selectedDynasty === "all" ||
-            pharaoh.dynasty === selectedDynasty;
-
-        return matchesSearch && matchesPeriod && matchesDynasty;
-
-    });
-
-
-    if (selectedSort === "name-asc") {
-        filtered.sort((a, b) => a.name.localeCompare(b.name));
-    }
-
-    else if (selectedSort === "name-desc") {
-        filtered.sort((a, b) => b.name.localeCompare(a.name));
-    }
-
-    displayPharaohs(filtered);
-
-}
-
-
-// ========================================
-// EVENT LISTENERS
-// ========================================
-
-if (searchInput) {
-    searchInput.addEventListener("input", filterPharaohs);
-}
-
-if (periodFilter) {
-    periodFilter.addEventListener("change", filterPharaohs);
-}
-
-if (dynastyFilter) {
-    dynastyFilter.addEventListener("change", filterPharaohs);
-}
-
-if (sortFilter) {
-    sortFilter.addEventListener("change", filterPharaohs);
-}
-
-
-// ========================================
-// PHARAOH DETAILS PAGE
-// ========================================
-
-function displayPharaohDetails() {
-
-    const detailsContainer = document.getElementById("pharaoh-details");
-
-    if (!detailsContainer) return;
-
-    const params = new URLSearchParams(window.location.search);
-
-    const pharaohId = params.get("id");
-
-    const pharaoh = pharaohs.find(function(item) {
-        return item.id === pharaohId;
-    });
-
-
-    if (!pharaoh) {
-
-        detailsContainer.innerHTML = `
-            <div class="pharaoh-not-found">
-                <h2>Pharaoh Not Found</h2>
-                <p>Sorry, we could not find this pharaoh.</p>
-                <a href="pharaohs.html" class="pharaoh-details-btn">
-                    Back to Gallery
-                </a>
-            </div>
-        `;
-
-        return;
-    }
-
-
-    document.title = pharaoh.name + " | Pharaoh's Legacy";
-
-
-    detailsContainer.innerHTML = `
-
-        <div class="pharaoh-details-card">
-
-            <div class="details-image">
-
-                <img
-                    src="${pharaoh.image}"
-                    alt="${pharaoh.name}"
-                    onerror="this.onerror=null; this.src='https://placehold.co/600x800/101820/C5A253?text=${encodeURIComponent(pharaoh.name)}';"
-                >
-
-            </div>
-
-            <div class="details-content">
-
-                <span class="details-label">
-                    ${pharaoh.periodName} | ${pharaoh.dynastyName}
-                </span>
-
-                <h1>${pharaoh.name}</h1>
-
-                <h2>${pharaoh.title}</h2>
-
-                <p class="details-description">
-                    ${pharaoh.description}
-                </p>
-
-                <div class="details-meta">
-
-                    <p><strong>Reign:</strong> ${pharaoh.reign}</p>
-
-                    <p><strong>Historical Period:</strong> ${pharaoh.periodName}</p>
-
-                    <p><strong>Dynasty:</strong> ${pharaoh.dynastyName}</p>
-
-                    <p><strong>Important Location:</strong> ${pharaoh.location}</p>
-
-                </div>
-
-                <section class="details-section">
-
-                    <h3>Major Achievements</h3>
-
-                    <ul>
-                        ${pharaoh.achievements.map(function(item) {
-                            return `<li>${item}</li>`;
-                        }).join("")}
-                    </ul>
-
-                </section>
-
-                <section class="details-section">
-
-                    <h3>Historical Legacy</h3>
-
-                    <p>${pharaoh.legacy}</p>
-
-                </section>
-
-                <a href="pharaohs.html" class="back-gallery-btn">
-                    ← Back to Pharaohs Gallery
-                </a>
-
-            </div>
-
-        </div>
-
-    `;
-
-}
-
-
-// ========================================
-// INITIALIZE PAGE
-// ========================================
 
 if (pharaohsGrid) {
+
+    const searchInput =
+        document.getElementById("pharaoh-search");
+
+    const periodFilter =
+        document.getElementById("pharaoh-period-filter");
+
+    const dynastyFilter =
+        document.getElementById("pharaoh-dynasty-filter");
+
+    const sortFilter =
+        document.getElementById("pharaoh-sort");
+
+    const noResults =
+        document.getElementById("pharaohs-no-results");
+
+    const resultCount =
+        document.getElementById("pharaoh-result-count");
+
+
+    // DISPLAY PHARAOHS
+    function displayPharaohs(items) {
+
+        pharaohsGrid.innerHTML = "";
+
+        resultCount.textContent =
+            `${items.length} pharaoh${items.length === 1 ? "" : "s"} found`;
+
+
+        // No results
+        if (items.length === 0) {
+
+            noResults.hidden = false;
+
+            return;
+
+        }
+
+        noResults.hidden = true;
+
+
+        // Create a card for each pharaoh
+        items.forEach(function (pharaoh) {
+
+            const card =
+                document.createElement("article");
+
+            card.className = "pharaoh-card";
+
+
+            // Image container
+            const imageWrap =
+                document.createElement("div");
+
+            imageWrap.className =
+                "pharaoh-card-image-wrap";
+
+
+            // Image
+            const image =
+                document.createElement("img");
+
+            image.className =
+                "pharaoh-card-image";
+
+            image.src = pharaoh.image;
+
+            image.alt = pharaoh.name;
+
+            image.loading = "lazy";
+
+            setPharaohImageFallback(image);
+
+
+            // Card information
+            const content =
+                document.createElement("div");
+
+            content.className =
+                "pharaoh-card-content";
+
+
+            // Period
+            const period =
+                document.createElement("span");
+
+            period.className =
+                "pharaoh-period";
+
+            period.textContent =
+                pharaoh.periodName;
+
+
+            // Name
+            const name =
+                document.createElement("h3");
+
+            name.textContent =
+                pharaoh.name;
+
+
+            // Dynasty and reign
+            const meta =
+                document.createElement("p");
+
+            meta.className =
+                "pharaoh-card-meta";
+
+            meta.textContent =
+                `${pharaoh.dynastyName} • ${pharaoh.reign}`;
+
+
+            // Description
+            const description =
+                document.createElement("p");
+
+            description.className =
+                "pharaoh-card-description";
+
+            description.textContent =
+                pharaoh.shortDescription;
+
+
+            // Details link
+            const link =
+                document.createElement("a");
+
+            link.className =
+                "pharaoh-details-btn";
+
+            link.href =
+                `pharaoh-details.html?id=${encodeURIComponent(pharaoh.id)}`;
+
+            link.textContent =
+                "View Details";
+
+
+            // Add elements together
+            imageWrap.appendChild(image);
+
+            content.append(
+                period,
+                name,
+                meta,
+                description,
+                link
+            );
+
+            card.append(
+                imageWrap,
+                content
+            );
+
+            pharaohsGrid.appendChild(card);
+
+        });
+
+    }
+
+
+
+    // =========================================
+    // SEARCH AND FILTERS
+    // =========================================
+
+    function filterPharaohs() {
+
+        const searchText =
+            searchInput.value.toLowerCase().trim();
+
+        const selectedPeriod =
+            periodFilter.value;
+
+        const selectedDynasty =
+            dynastyFilter.value;
+
+        const selectedSort =
+            sortFilter.value;
+
+
+        // Filter the data
+        let filtered = pharaohs.filter(function (pharaoh) {
+
+            const searchableText = [
+
+                pharaoh.name,
+                pharaoh.shortDescription,
+                pharaoh.biography,
+                pharaoh.periodName,
+                pharaoh.dynastyName,
+                pharaoh.title
+
+            ].join(" ").toLowerCase();
+
+
+            const matchesSearch =
+                searchableText.includes(searchText);
+
+
+            const matchesPeriod =
+                selectedPeriod === "all" ||
+                pharaoh.period === selectedPeriod;
+
+
+            const matchesDynasty =
+                selectedDynasty === "all" ||
+                pharaoh.dynasty === selectedDynasty;
+
+
+            return (
+                matchesSearch &&
+                matchesPeriod &&
+                matchesDynasty
+            );
+
+        });
+
+
+        // SORTING
+        if (selectedSort === "name-asc") {
+
+            filtered.sort(function (a, b) {
+
+                return a.name.localeCompare(b.name);
+
+            });
+
+        }
+
+
+        if (selectedSort === "name-desc") {
+
+            filtered.sort(function (a, b) {
+
+                return b.name.localeCompare(a.name);
+
+            });
+
+        }
+
+
+        // Display filtered results
+        displayPharaohs(filtered);
+
+    }
+
+
+
+    // Listen for user interactions
+
+    searchInput.addEventListener(
+        "input",
+        filterPharaohs
+    );
+
+    periodFilter.addEventListener(
+        "change",
+        filterPharaohs
+    );
+
+    dynastyFilter.addEventListener(
+        "change",
+        filterPharaohs
+    );
+
+    sortFilter.addEventListener(
+        "change",
+        filterPharaohs
+    );
+
+
+    // Display all pharaohs when page loads
     displayPharaohs(pharaohs);
+
 }
 
-displayPharaohDetails();
+
+
+// =========================================
+// PHARAOH DETAILS PAGE
+// =========================================
+
+const detailContainer =
+    document.getElementById("pharaoh-detail-content");
+
+
+if (detailContainer) {
+
+    // Get ID from URL
+    const params =
+        new URLSearchParams(window.location.search);
+
+    const pharaohId =
+        params.get("id");
+
+
+    // Find selected pharaoh
+    const selectedPharaoh =
+        pharaohs.find(function (item) {
+
+            return item.id === pharaohId;
+
+        });
+
+
+    const notFoundMessage =
+        document.getElementById("pharaoh-detail-not-found");
+
+
+    // Check if pharaoh exists
+    if (!selectedPharaoh) {
+
+        detailContainer.hidden = true;
+
+        if (notFoundMessage) {
+
+            notFoundMessage.hidden = false;
+
+        }
+
+    }
+
+    else {
+
+        detailContainer.innerHTML = "";
+
+
+        // Pharaoh image
+        const image =
+            document.createElement("img");
+
+        image.className =
+            "pharaoh-detail-image";
+
+        image.src =
+            selectedPharaoh.image;
+
+        image.alt =
+            selectedPharaoh.name;
+
+        setPharaohImageFallback(image);
+
+
+        // Information container
+        const info =
+            document.createElement("div");
+
+        info.className =
+            "pharaoh-detail-info";
+
+
+        // Period
+        const period =
+            document.createElement("span");
+
+        period.className =
+            "pharaoh-period";
+
+        period.textContent =
+            selectedPharaoh.periodName;
+
+
+        // Pharaoh name
+        const title =
+            document.createElement("h1");
+
+        title.textContent =
+            selectedPharaoh.name;
+
+
+        // Biography
+        const biography =
+            document.createElement("p");
+
+        biography.textContent =
+            selectedPharaoh.biography;
+
+
+        // Facts container
+        const facts =
+            document.createElement("div");
+
+        facts.className =
+            "pharaoh-detail-facts";
+
+
+        // Facts data
+        const factItems = [
+
+            ["Reign", selectedPharaoh.reign],
+
+            ["Dynasty", selectedPharaoh.dynastyName],
+
+            ["Historical Period", selectedPharaoh.periodName],
+
+            ["Royal Title", selectedPharaoh.title]
+
+        ];
+
+
+        // Create facts
+        factItems.forEach(function (item) {
+
+            const fact =
+                document.createElement("div");
+
+            fact.className =
+                "pharaoh-fact";
+
+
+            const label =
+                document.createElement("strong");
+
+            label.textContent =
+                item[0];
+
+
+            const value =
+                document.createElement("span");
+
+            value.textContent =
+                item[1];
+
+
+            fact.append(
+                label,
+                value
+            );
+
+            facts.appendChild(fact);
+
+        });
+
+
+        // Achievements heading
+        const achievementsTitle =
+            document.createElement("h2");
+
+        achievementsTitle.textContent =
+            "Major Achievements";
+
+
+        // Achievements list
+        const achievementsList =
+            document.createElement("ul");
+
+        achievementsList.className =
+            "pharaoh-achievements";
+
+
+        selectedPharaoh.achievements.forEach(
+            function (achievement) {
+
+                const item =
+                    document.createElement("li");
+
+                item.textContent =
+                    achievement;
+
+                achievementsList.appendChild(item);
+
+            }
+        );
+
+
+        // Add everything to the page
+        info.append(
+            period,
+            title,
+            biography,
+            facts,
+            achievementsTitle,
+            achievementsList
+        );
+
+
+        detailContainer.append(
+            image,
+            info
+        );
+
+
+        // Update browser title
+        document.title =
+            `${selectedPharaoh.name} | Pharaoh's Legacy`;
+
+    }
+
+}
