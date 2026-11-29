@@ -6,7 +6,7 @@
   <meta name="description" content="Pharaoh's Legacy - an interactive online museum showcasing the history and heritage of ancient Egypt.">
   <title>Pharaoh's Legacy | Home</title>
 
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="../css/style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -29,130 +29,149 @@
         <span class="bar"></span>
       </button>
 
-      <ul class="nav-menu" id="nav-menu">
-        <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="artifacts.html" class="nav-link">Artifacts</a></li>
-        <li><a href="pharaohs.html" class="nav-link">Pharaohs</a></li>
-        <li><a href="timeline.html" class="nav-link">Timeline</a></li>
-        <li><a href="exhibitions.html" class="nav-link">Exhibitions</a></li>
-      </ul>
+<ul class="nav-menu" id="nav-menu">
+    <li><a href="index.html" class="nav-link">Home</a></li>
+    <li><a href="about.html" class="nav-link">About</a></li>
+    <li><a href="artifacts.html" class="nav-link">Artifacts</a></li>
+    <li><a href="pharaohs.html" class="nav-link">Pharaohs</a></li>
+    <li><a href="timeline.html" class="nav-link">Timeline</a></li>
+    <li><a href="exhibitions.html" class="nav-link">Exhibitions</a></li>
 
+</ul>
     </nav>
   </header>
 
   <!-- ========== MAIN CONTENT ========== -->
 
-      <!-- Featured Artifacts Section -->
-    <section class="featured" id="featured">
-      <div class="container">
-        <h2 class="section-title">Featured Artifacts</h2>
-        <p class="section-subtitle">A glimpse of the treasures waiting for you inside the museum.</p>
+<!-- ========== MAIN CONTENT ========== -->
+<main>
 
-        <div class="card-grid">
-
-          <article class="card">
-            <div class="card-image placeholder">Image</div>
-            <div class="card-body">
-              <h3>Golden Mask</h3>
-              <p>A symbol of royal power and the journey to the afterlife.</p>
-              <a href="artifacts.html" class="card-link">View Artifacts →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-image placeholder">Image</div>
-            <div class="card-body">
-              <h3>Ancient Papyrus</h3>
-              <p>Written records that preserve the knowledge of ancient Egypt.</p>
-              <a href="artifacts.html" class="card-link">View Artifacts →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <div class="card-image placeholder">Image</div>
-            <div class="card-body">
-              <h3>Royal Jewelry</h3>
-              <p>Fine craftsmanship made from gold and precious stones.</p>
-              <a href="artifacts.html" class="card-link">View Artifacts →</a>
-            </div>
-          </article>
-
-        </div>
+  <!-- Hero Section -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Pharaoh's Legacy</h1>
+      <p class="hero-tagline">Discover the Past. Explore the Legacy.</p>
+      <p class="hero-text">
+        Step into an interactive museum dedicated to the splendor of ancient
+        Egypt. Explore legendary artifacts, meet the pharaohs, and travel
+        through thousands of years of history.
+      </p>
+      <div class="hero-buttons">
+        <a href="artifacts.html" class="btn btn-primary">Explore Artifacts</a>
+        <a href="about.html" class="btn btn-secondary">Learn More</a>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Pharaohs Intro Section -->
-    <section class="split" id="pharaohs-intro">
-      <div class="container split-inner">
-        <div class="split-text">
-          <h2>Meet the Pharaohs</h2>
-          <p>
-            Discover the rulers who built pyramids, expanded an empire, and
-            left a legacy that still inspires the world today.
-          </p>
-          <a href="pharaohs.html" class="btn btn-dark">Explore Pharaohs</a>
-        </div>
-        <div class="split-image placeholder">Image</div>
+  <!-- Introduction Section -->
+  <section class="intro" id="introduction">
+    <div class="container">
+      <h2>Welcome to the Museum</h2>
+      <p>
+        Pharaoh's Legacy brings the richness of ancient Egyptian civilization
+        to your screen. Browse historical artifacts, discover famous pharaohs,
+        and learn how one of the world's greatest civilizations shaped our
+        history.
+      </p>
+    </div>
+  </section>
+
+  <!-- Featured Artifacts Section -->
+  <section class="featured" id="featured">
+    <div class="container">
+      <h2 class="section-title">Featured Artifacts</h2>
+      <p class="section-subtitle">
+        A glimpse of the treasures waiting for you inside the museum.
+      </p>
+
+      <div class="card-grid">
+
+        <article class="card">
+          <div class="card-image">
+            <img src="../images/home/goldmask.jpg"
+                 alt="Tutankhamun's golden mask">
+          </div>
+          <div class="card-body">
+            <h3>Golden Mask</h3>
+            <p>A symbol of royal power and the journey to the afterlife.</p>
+            <a href="artifacts.html" class="card-link">View Artifacts →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="../images/home/paypruspaper.jpg"
+                 alt="Ancient Egyptian papyrus">
+          </div>
+          <div class="card-body">
+            <h3>Ancient Papyrus</h3>
+            <p>Written records that preserve the knowledge of ancient Egypt.</p>
+            <a href="artifacts.html" class="card-link">View Artifacts →</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="card-image">
+            <img src="../images/home/jewelry.jpg"
+                 alt="Ancient Egyptian royal jewelry">
+          </div>
+          <div class="card-body">
+            <h3>Royal Jewelry</h3>
+            <p>Fine craftsmanship made from gold and precious stones.</p>
+            <a href="artifacts.html" class="card-link">View Artifacts →</a>
+          </div>
+        </article>
+
       </div>
-    </section>
+    </div>
+  </section>
 
-    <!-- Timeline Intro Section -->
-    <section class="split split-reverse" id="timeline-intro">
-      <div class="container split-inner">
-        <div class="split-text">
-          <h2>Travel Through Time</h2>
-          <p>
-            Follow the story of ancient Egypt from its earliest dynasties
-            to its greatest achievements, in chronological order.
-          </p>
-          <a href="timeline.html" class="btn btn-dark">View Timeline</a>
-        </div>
-        <div class="split-image placeholder">Image</div>
-      </div>
-    </section>
-
-    <!-- Call To Action Section -->
-    <section class="cta" id="cta">
-      <div class="container">
-        <h2>Ready to Begin Your Journey?</h2>
-        <p>Step inside and explore thousands of years of history.</p>
-        <a href="exhibitions.html" class="btn btn-primary">Visit Exhibitions</a>
-      </div>
-    </section>
-  <main>
-
-    <!-- Hero Section -->
-    <section class="hero" id="hero">
-      <div class="hero-content">
-        <h1>Pharaoh's Legacy</h1>
-        <p class="hero-tagline">Discover the Past. Explore the Legacy.</p>
-        <p class="hero-text">
-          Step into an interactive museum dedicated to the splendor of ancient
-          Egypt. Explore legendary artifacts, meet the pharaohs, and travel
-          through thousands of years of history.
-        </p>
-        <div class="hero-buttons">
-          <a href="artifacts.html" class="btn btn-primary">Explore Artifacts</a>
-          <a href="about.html" class="btn btn-secondary">Learn More</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- Introduction Section -->
-    <section class="intro" id="introduction">
-      <div class="container">
-        <h2>Welcome to the Museum</h2>
+  <!-- Pharaohs Intro Section -->
+  <section class="split" id="pharaohs-intro">
+    <div class="container split-inner">
+      <div class="split-text">
+        <h2>Meet the Pharaohs</h2>
         <p>
-          Pharaoh's Legacy brings the richness of ancient Egyptian civilization
-          to your screen. Browse historical artifacts, discover famous pharaohs,
-          and learn how one of the world's greatest civilizations shaped our
-          history.
+          Discover the rulers who built pyramids, expanded an empire, and
+          left a legacy that still inspires the world today.
         </p>
+        <a href="pharaohs.html" class="btn btn-dark">Explore Pharaohs</a>
       </div>
-    </section>
+      <div class="split-image">
+        <img src="../images/home/meetpharaohs.jpg"
+             alt="Ancient Egyptian pharaoh statues">
+      </div>
+    </div>
+  </section>
 
-  </main>
+  <!-- Timeline Intro Section -->
+  <section class="split split-reverse" id="timeline-intro">
+    <div class="container split-inner">
+      <div class="split-text">
+        <h2>Travel Through Time</h2>
+        <p>
+          Follow the story of ancient Egypt from its earliest dynasties
+          to its greatest achievements, in chronological order.
+        </p>
+        <a href="timeline.html" class="btn btn-dark">View Timeline</a>
+      </div>
+      <div class="split-image">
+        <img src="../images/home/travelthrough.jpg"
+             alt="The pyramids of Giza">
+      </div>
+    </div>
+  </section>
+
+  <!-- Call To Action Section -->
+  <section class="cta" id="cta">
+    <div class="container">
+      <h2>Ready to Begin Your Journey?</h2>
+      <p>Step inside and explore thousands of years of history.</p>
+      <a href="exhibitions.html" class="btn btn-primary">Visit Exhibitions</a>
+    </div>
+  </section>
+
+</main>
   <!-- ========== FOOTER ========== -->
   <footer class="site-footer">
     <div class="container footer-grid">
