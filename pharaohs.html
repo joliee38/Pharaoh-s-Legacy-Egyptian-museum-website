@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover the rulers of ancient Egypt and explore their stories.">
+
+    <title>Pharaohs | Pharaoh's Legacy</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/pharaohs.css">
+
+    <script src="../js/script.js" defer></script>
+    <script src="../js/pharaohs.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER AND NAVBAR -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon" aria-hidden="true">☥</span>
+                <span class="logo-text">Pharaoh's Legacy</span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle"
+                    type="button"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="artifacts.html" class="nav-link">Artifacts</a></li>
+                <li><a href="pharaohs.html" class="nav-link active" aria-current="page">Pharaohs</a></li>
+                <li><a href="timeline.html" class="nav-link">Timeline</a></li>
+                <li><a href="exhibitions.html" class="nav-link">Exhibitions</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- HERO SECTION -->
+        <section class="pharaohs-hero">
+
+            <div class="pharaohs-hero-content">
+
+                <span class="pharaohs-eyebrow">
+                    Rulers of the Nile
+                </span>
+
+                <h1>Meet the Pharaohs</h1>
+
+                <p>
+                    Discover the kings and queens who shaped
+                    the history of ancient Egypt.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- PHARAOHS GALLERY -->
+        <section class="pharaohs-section">
+
+            <div class="pharaohs-container">
+
+                <div class="pharaohs-heading">
+
+                    <span class="section-kicker">
+                        The Royal Collection
+                    </span>
+
+                    <h2>Explore Ancient Egyptian Rulers</h2>
+
+                    <p>
+                        Search the collection or filter rulers
+                        by historical period and dynasty.
+                    </p>
+
+                </div>
+
+
+                <!-- SEARCH AND FILTERS -->
+                <div class="pharaohs-controls">
+
+                    <input
+                        type="search"
+                        id="pharaoh-search"
+                        placeholder="Search by name or achievement..."
+                        autocomplete="off"
+                        aria-label="Search pharaohs"
+                    >
+
+                    <select id="pharaoh-period-filter"
+                            aria-label="Filter by historical period">
+
+                        <option value="all">All Periods</option>
+                        <option value="early-dynastic">Early Dynastic Period</option>
+                        <option value="old-kingdom">Old Kingdom</option>
+                        <option value="middle-kingdom">Middle Kingdom</option>
+                        <option value="new-kingdom">New Kingdom</option>
+                        <option value="late-period">Late Period</option>
+                        <option value="ptolemaic">Ptolemaic Period</option>
+
+                    </select>
+
+
+                    <select id="pharaoh-dynasty-filter"
+                            aria-label="Filter by dynasty">
+
+                        <option value="all">All Dynasties</option>
+                        <option value="1">1st Dynasty</option>
+                        <option value="3">3rd Dynasty</option>
+                        <option value="4">4th Dynasty</option>
+                        <option value="18">18th Dynasty</option>
+                        <option value="19">19th Dynasty</option>
+                        <option value="ptolemaic">Ptolemaic Dynasty</option>
+
+                    </select>
+
+
+                    <select id="pharaoh-sort"
+                            aria-label="Sort pharaohs">
+
+                        <option value="default">Default Order</option>
+                        <option value="name-asc">Name: A to Z</option>
+                        <option value="name-desc">Name: Z to A</option>
+
+                    </select>
+
+                </div>
+
+
+                <!-- RESULTS COUNT -->
+                <p id="pharaoh-result-count"
+                   class="pharaohs-result-count"
+                   aria-live="polite">
+                </p>
+
+
+                <!-- PHARAOHS CARDS WILL APPEAR HERE -->
+                <div class="pharaohs-grid" id="pharaohs-grid">
+                </div>
+
+
+                <!-- NO RESULTS MESSAGE -->
+                <p class="pharaohs-no-results"
+                   id="pharaohs-no-results"
+                   hidden>
+
+                    No pharaohs match your search.
+                    Try another name or filter.
+
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+
+        <div class="container">
+
+            <p>
+                &copy;
+                <span id="current-year"></span>
+                Pharaoh's Legacy. All Rights Reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
