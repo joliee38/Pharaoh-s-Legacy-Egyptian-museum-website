@@ -1,0 +1,569 @@
+
+/* =========================================
+   PHARAOHS GALLERY
+   1. HERO SECTION
+========================================= */
+
+.pharaohs-hero {
+    min-height: 270px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 55px 20px;
+    text-align: center;
+    color: var(--white);
+    background:
+        linear-gradient(
+            rgba(16, 24, 32, 0.90),
+            rgba(16, 24, 32, 0.91)
+        ),
+        radial-gradient(circle at 80% 20%, #34495a, #101820 65%);
+
+    border-bottom: 2px solid var(--gold);
+}
+
+.pharaohs-hero-content {
+    max-width: 850px;
+}
+
+.pharaohs-eyebrow,
+.section-kicker {
+    display: inline-block;
+    color: var(--gold);
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.pharaohs-hero h1 {
+    color: var(--gold);
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    margin-bottom: 14px;
+}
+
+.pharaohs-hero p {
+    color: var(--beige);
+    font-size: 1.05rem;
+}
+
+
+/* =========================================
+   2. GALLERY SECTION
+========================================= */
+
+.pharaohs-section {
+    background-color: var(--beige);
+    padding: 55px 20px 70px;
+    min-height: 420px;
+}
+
+.pharaohs-container {
+    width: min(1120px, 100%);
+    margin: 0 auto;
+}
+
+.pharaohs-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.pharaohs-heading h2 {
+    color: var(--navy);
+    font-size: clamp(1.7rem, 3vw, 2.25rem);
+    margin-bottom: 10px;
+}
+
+.pharaohs-heading p {
+    color: #666;
+}
+
+
+/* =========================================
+   3. SEARCH AND FILTERS
+========================================= */
+
+.pharaohs-controls {
+    display: grid;
+
+    grid-template-columns:
+        minmax(220px, 2fr)
+        repeat(3, minmax(145px, 1fr));
+
+    gap: 12px;
+    margin: 28px 0 14px;
+}
+
+.pharaohs-controls input,
+.pharaohs-controls select {
+
+    width: 100%;
+    min-height: 44px;
+
+    padding: 10px 13px;
+
+    border: 1px solid #d8c69e;
+    border-radius: 7px;
+
+    background-color: var(--white);
+    color: var(--charcoal);
+
+    font-family: inherit;
+    font-size: 0.9rem;
+
+    outline: none;
+
+}
+
+.pharaohs-controls input:focus,
+.pharaohs-controls select:focus {
+
+    border-color: var(--gold);
+
+    box-shadow:
+        0 0 0 3px rgba(197, 162, 83, 0.18);
+
+}
+
+
+.pharaohs-result-count {
+
+    color: #777;
+    font-size: 0.9rem;
+    margin: 12px 0 20px;
+
+}
+
+
+/* =========================================
+   4. PHARAOHS GRID
+========================================= */
+
+.pharaohs-grid {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+
+    gap: 24px;
+
+}
+
+
+/* PHARAOH CARD */
+
+.pharaoh-card {
+
+    background-color: var(--white);
+
+    border: 1px solid rgba(197, 162, 83, 0.35);
+
+    border-radius: 10px;
+
+    overflow: hidden;
+
+    box-shadow:
+        0 5px 18px rgba(16, 24, 32, 0.08);
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease;
+
+}
+
+.pharaoh-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(16, 24, 32, 0.14);
+
+}
+
+
+/* CARD IMAGE */
+
+.pharaoh-card-image-wrap {
+
+    height: 245px;
+
+    background-color: var(--navy);
+
+    overflow: hidden;
+
+}
+
+.pharaoh-card-image {
+
+    width: 100%;
+    height: 100%;
+
+    object-fit:fill;
+
+    display: block;
+
+}
+
+
+/* CARD INFORMATION */
+
+.pharaoh-card-content {
+
+    padding: 20px;
+
+}
+
+.pharaoh-period {
+
+    display: inline-block;
+
+    color: #8b6b25;
+
+    background-color: #f7efd9;
+
+    border: 1px solid #ead9ae;
+
+    border-radius: 20px;
+
+    padding: 4px 10px;
+
+    font-size: 0.72rem;
+
+    font-weight: 700;
+
+    margin-bottom: 10px;
+
+}
+
+.pharaoh-card h3 {
+
+    color: var(--navy);
+
+    font-size: 1.35rem;
+
+    margin-bottom: 8px;
+
+}
+
+.pharaoh-card-meta {
+
+    color: #777;
+
+    font-size: 0.88rem;
+
+    margin-bottom: 10px;
+
+}
+
+.pharaoh-card-description {
+
+    color: #555;
+
+    font-size: 0.93rem;
+
+    min-height: 68px;
+
+    margin-bottom: 17px;
+
+}
+
+
+/* VIEW DETAILS BUTTON */
+
+.pharaoh-details-btn {
+
+    display: inline-block;
+
+    background-color: var(--navy);
+
+    color: var(--white);
+
+    padding: 9px 16px;
+
+    border-radius: 5px;
+
+    font-size: 0.88rem;
+
+    font-weight: 700;
+
+    transition: background 0.2s ease;
+
+}
+
+.pharaoh-details-btn:hover {
+
+    background-color: #8b6b25;
+
+    color: var(--white);
+
+}
+
+
+/* =========================================
+   5. NO RESULTS MESSAGE
+========================================= */
+
+.pharaohs-no-results {
+
+    text-align: center;
+
+    color: #765d2b;
+
+    background-color: var(--white);
+
+    border: 1px dashed var(--gold);
+
+    border-radius: 8px;
+
+    padding: 25px;
+
+    margin-top: 25px;
+
+}
+
+
+/* =========================================
+   6. PHARAOH DETAILS PAGE
+========================================= */
+
+.pharaoh-detail-main {
+
+    min-height: 65vh;
+
+    background-color: var(--beige);
+
+    padding: 40px 20px 70px;
+
+}
+
+.back-to-pharaohs {
+
+    display: inline-block;
+
+    color: #806322;
+
+    font-weight: 700;
+
+    margin-bottom: 22px;
+
+}
+
+.back-to-pharaohs:hover {
+
+    text-decoration: underline;
+
+}
+
+
+.pharaoh-detail-card {
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(260px, 0.85fr)
+        minmax(0, 1.4fr);
+
+    gap: 35px;
+
+    padding: 30px;
+
+    background-color: var(--white);
+
+    border: 1px solid rgba(197, 162, 83, 0.4);
+
+    border-radius: 12px;
+
+    box-shadow:
+        0 7px 25px rgba(16, 24, 32, 0.08);
+
+}
+
+
+.pharaoh-detail-image {
+
+    width: 100%;
+
+    min-height: 360px;
+
+    max-height: 520px;
+
+    object-fit:cover;
+
+    border-radius: 8px;
+
+    background-color: var(--navy);
+
+}
+
+
+.pharaoh-detail-info h1 {
+
+    color: var(--navy);
+
+    font-size: clamp(2rem, 4vw, 2.8rem);
+
+    margin: 8px 0 15px;
+
+}
+
+.pharaoh-detail-info p {
+
+    color: #555;
+
+    line-height: 1.8;
+
+    margin-bottom: 16px;
+
+}
+
+
+/* DETAILS FACTS */
+
+.pharaoh-detail-facts {
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin: 20px 0;
+
+}
+
+.pharaoh-fact {
+
+    padding: 13px;
+
+    background-color: #f8f4e9;
+
+    border-left: 3px solid var(--gold);
+
+    border-radius: 4px;
+
+}
+
+.pharaoh-fact strong {
+
+    display: block;
+
+    color: #8b6b25;
+
+    font-size: 0.78rem;
+
+    margin-bottom: 4px;
+
+}
+
+.pharaoh-fact span {
+
+    color: var(--charcoal);
+
+}
+
+
+.pharaoh-detail-info h2 {
+
+    color: var(--navy);
+
+    font-size: 1.35rem;
+
+    margin: 20px 0 10px;
+
+}
+
+.pharaoh-achievements {
+
+    padding-left: 20px;
+
+    color: #555;
+
+}
+
+.pharaoh-achievements li {
+
+    margin-bottom: 8px;
+
+    line-height: 1.6;
+
+}
+
+.pharaohs-loading {
+
+    color: #777;
+
+    padding: 20px;
+
+}
+
+
+/* =========================================
+   7. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 850px) {
+
+    .pharaohs-controls {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+    .pharaohs-controls input {
+
+        grid-column: 1 / -1;
+
+    }
+
+    .pharaohs-grid {
+
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .pharaohs-hero {
+
+        min-height: 230px;
+
+    }
+
+    .pharaohs-controls,
+    .pharaohs-grid,
+    .pharaoh-detail-card,
+    .pharaoh-detail-facts {
+
+        grid-template-columns: 1fr;
+
+    }
+
+    .pharaoh-card-image-wrap {
+
+        height: 230px;
+
+    }
+
+    .pharaoh-detail-card {
+
+        padding: 18px;
+
+    }
+
+    .pharaoh-detail-image {
+
+        min-height: 260px;
+
+        max-height: 360px;
+
+    }
+
+}
