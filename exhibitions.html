@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore special exhibitions at Pharaoh's Legacy, an online museum of ancient Egyptian civilization.">
+    <title>Exhibitions | Pharaoh's Legacy</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/exhibitions.css">
+    <script src="../js/script.js" defer></script>
+    <script src="../js/exhibitions.js" defer ></script>
+</head>
+<body>
+
+    <!-- HEADER + NAVBAR -->
+    <header class="site-header">
+        <nav class="navbar" aria-label="Main navigation">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon" aria-hidden="true">☥</span>
+                <span class="logo-text">Pharaoh's Legacy</span>
+            </a>
+
+            <button class="nav-toggle" id="nav-toggle" type="button"
+                    aria-label="Toggle navigation menu"
+                    aria-expanded="false"
+                    aria-controls="nav-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="artifacts.html" class="nav-link">Artifacts</a></li>
+                <li><a href="pharaohs.html" class="nav-link">Pharaohs</a></li>
+                <li><a href="timeline.html" class="nav-link">Timeline</a></li>
+                <li><a href="exhibitions.html" class="nav-link active" aria-current="page">Exhibitions</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- PAGE BANNER -->
+        <section class="exhibitions-banner">
+            <div class="container">
+                <span class="banner-eyebrow">PHARAOH'S LEGACY MUSEUM</span>
+                <h1>Explore Our Exhibitions</h1>
+                <p>
+                    Discover the stories behind ancient Egyptian treasures,
+                    royal lives, art, and beliefs through our special exhibitions.
+                </p>
+                <a href="#exhibitions-list" class="btn btn-primary">Explore Exhibitions</a>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="exhibitions-intro">
+            <div class="container">
+                <h2 class="section-title">Stories Beyond the Artifacts</h2>
+                <p>
+                    Each exhibition brings together objects, people, and events
+                    that reveal a different part of ancient Egyptian civilization.
+                    Choose an exhibition and begin exploring.
+                </p>
+            </div>
+        </section>
+
+        <!-- FEATURED EXHIBITION -->
+        <section class="featured-exhibition-section">
+            <div class="container">
+                <div class="featured-exhibition" id="featured-exhibition">
+                    <!-- Featured exhibition is displayed by JavaScript -->
+                </div>
+            </div>
+        </section>
+
+        <!-- EXHIBITIONS COLLECTION -->
+        <section class="exhibitions-section" id="exhibitions-list">
+            <div class="container">
+
+                <div class="exhibitions-heading">
+                    <div>
+                        <h2 class="section-title">All Exhibitions</h2>
+                        <p class="section-subtitle">
+                            Browse our current and upcoming museum experiences.
+                        </p>
+                    </div>
+                    <p class="exhibition-count" id="exhibition-count" aria-live="polite"></p>
+                </div>
+
+                <!-- SEARCH AND FILTERS -->
+                <div class="exhibition-controls">
+                    <div class="exhibition-search">
+                        <label for="exhibition-search">Search exhibitions</label>
+                        <input
+                            type="search"
+                            id="exhibition-search"
+                            placeholder="Search by title or topic..."
+                        >
+                    </div>
+
+                    <div class="exhibition-filter">
+                        <label for="exhibition-status-filter">Exhibition status</label>
+                        <select id="exhibition-status-filter">
+                            <option value="all">All Exhibitions</option>
+                            <option value="current">Current</option>
+                            <option value="upcoming">Upcoming</option>
+                            <option value="past">Past</option>
+                        </select>
+                    </div>
+
+                    <div class="exhibition-filter">
+                        <label for="exhibition-sort">Sort by</label>
+                        <select id="exhibition-sort">
+                            <option value="default">Featured First</option>
+                            <option value="title-asc">Title: A to Z</option>
+                            <option value="title-desc">Title: Z to A</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- EXHIBITION CARDS -->
+                <div class="exhibitions-grid" id="exhibitions-grid">
+                    <!-- Exhibition cards are added using JavaScript -->
+                </div>
+
+                <p class="exhibitions-no-results" id="exhibitions-no-results" hidden>
+                    No exhibitions found. Try another search or filter.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="exhibitions-cta">
+            <div class="container">
+                <h2>Your Journey Through Ancient Egypt Starts Here</h2>
+                <p>Explore the people, objects, and stories that shaped one of history's greatest civilizations.</p>
+                <a href="artifacts.html" class="btn btn-primary">Discover Artifacts</a>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- EXHIBITION DETAILS DIALOG -->
+    <dialog class="exhibition-dialog" id="exhibition-dialog" aria-labelledby="dialog-title">
+        <button class="dialog-close" id="dialog-close" type="button" aria-label="Close exhibition details">&times;</button>
+        <div id="dialog-content"></div>
+    </dialog>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+        <div class="container footer-grid">
+
+            <div class="footer-col footer-about">
+                <a href="index.html" class="logo">
+                    <span class="logo-icon" aria-hidden="true">☥</span>
+                    <span class="logo-text">Pharaoh's Legacy</span>
+                </a>
+                <p>
+                    An interactive online museum celebrating the history, art,
+                    and heritage of ancient Egyptian civilization.
+                </p>
+            </div>
+
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="exhibitions.html">Exhibitions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Explore</h3>
+                <ul>
+                    <li><a href="artifacts.html">Artifacts</a></li>
+                    <li><a href="pharaohs.html">Pharaohs</a></li>
+                    <li><a href="timeline.html">Timeline</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h3>Contact</h3>
+                <ul>
+                    <li>Alexandria, Egypt</li>
+                    <li><a href="mailto:info@pharaohslegacy.com">info@pharaohslegacy.com</a></li>
+                    <li><a href="tel:+201000000000">+20 100 000 0000</a></li>
+                </ul>
+            </div>
+
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; <span id="current-year">2026</span> Pharaoh's Legacy. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
