@@ -32,6 +32,21 @@ const userSchema = new mongoose.Schema(
       type: Boolean,
       default: true,
     },
+
+    favorites: [
+      {
+        item: {
+          type: mongoose.Schema.Types.ObjectId,
+          required: true,
+          refPath: "favorites.itemType"
+        },
+        itemType: {
+          type: String,
+          required: true,
+          enum: ["Pharaoh", "Artifact"]
+        }
+      }
+    ]
   },
   {
     timestamps: true,
